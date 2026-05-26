@@ -1,0 +1,23 @@
+{
+  "name": "@agentmemory-example/enterprise-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sample enterprise app demoing 4 use cases on top of agentmemory: dev assistant, customer support, knowledge base, sales CRM.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "seed": "tsx src/cli.ts seed",
+    "demo": "tsx src/cli.ts demo",
+    "ask": "tsx src/cli.ts ask",
+    "record": "tsx src/cli.ts record",
+    "health": "tsx src/cli.ts health"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
